@@ -6,7 +6,7 @@ export const Footer = () => {
         <footer className='footer-section' id='footer'>  
             <div className='section-content'>
                 <p className='copyright-text'>
-                    2025 Brian LockSmith Services
+                Copyright &#169; A Plus Roadside Rescue LLC
                 </p>
 
             <div className='social-link-list'>
@@ -28,22 +28,22 @@ export const Footer = () => {
                     </Link>  */}
 
                     <a href='https://sweetestadsmedia.com' target='_blank' rel='noopener noreferrer' className='policy-link'>
-                        Copyright &#169; 2025. Created by Sweetest Interactive AdsMedia
+                          {/* Created by Sweetest Interactive AdsMedia */}
                     </a>                        
             </div>
 
             <p className='policy-text'>
-                {/* {/* We would need to create the Privacy Policy */} */}
-                <Link activeClass='active' to='intro' className='policy-link'> 
+                {/* {/* We would need to create the Privacy Policy */} 
+                {/* <Link activeClass='active' to='intro' className='policy-link'> 
                     Privacy Policy
-                </Link>
+                </Link> */}
 
                 <span className='separator'> . </span>
                 
                 {/* We would need to create the Refund Policy */}
-                <Link activeClass='active' to='intro' className='policy-link'> 
+                {/* <Link activeClass='active' to='intro' className='policy-link'> 
                     Refund Policy
-                </Link>
+                </Link> */}
                     {/* 
                     <a href=# class="policy-link">
                         Privacy Policy.

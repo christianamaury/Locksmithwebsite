@@ -1,12 +1,15 @@
 import React from "react";
-import { useEffect } from "react";
+import {useEffect} from "react";
 
-export const ScriptComp = () =>{
+// useEffect lets you run side effects in Functional Components; 
+// [] on the useEffect meansrun this effect once, when the component mounts 
+// (like componentDidMount in class components).
+
+export const ScriptComp = () => {
     useEffect(() => {
-
-        //Runs once the component has rendered. 
-        //Variables for closing menu when the nav link is clicked
-        const navLinks = document.querySelectorAll (".nav-menu .nav-link");
+        // Run code after the component has rendered. 
+        //Variable for closing menu when the nav link is clicked
+        const navLinks = document.querySelectorAll(".nav-menu .nav-link");
         const menuOpenButton = document.querySelector("#menu-open-button");
         const menuClosedButton = document.querySelector("#menu-close-button");
 
@@ -15,11 +18,10 @@ export const ScriptComp = () =>{
         };
 
         const handleClosedClick = () => {
-            document.body.classList.remove("show-mobile-menu");
+            document.body.classList.remove("show-mobile-menu"); 
         };
 
-        if(menuOpenButton)
-        {
+        if(menuOpenButton){
             menuOpenButton.addEventListener("click", handleClick);
         }
 
@@ -27,12 +29,14 @@ export const ScriptComp = () =>{
             menuClosedButton.addEventListener("click", handleClosedClick);
         }
 
-        //Testing: handleClosedClick
+        //Testing: handleClosedClick 
         navLinks.forEach(link => {
-            link.addEventListener ("click", handleClosedClick);
+
+            link.addEventListener("click", handleClosedClick);
+            
         });
 
-        //Cleaned up, listener on unamount;
+        //Cleanup of the listener on unamount;
         return () => {
             if(menuOpenButton){
                 menuOpenButton.removeEventListener("click", handleClick);
@@ -40,16 +44,26 @@ export const ScriptComp = () =>{
 
             if(menuClosedButton){
                 menuClosedButton.removeEventListener("click", handleClosedClick);
-            } 
+            }
 
-            //Cleaning up to prevenet any memory leaks; 
+            //Cleanup to prevent any memory leaks; 
             navLinks.forEach(link => {
                 link.removeEventListener("click", handleClosedClick);
             })
+            
         };
 
-    }, []);
-    
-    //No visual output
-    return null; 
+    },[]);
+
+    // No visual output
+    return null;
+   
 }
+
+
+// const menuOpenButton = document.querySelector ("#menu-open-button");
+// menuOpenButton.addEventListener("click", () => {
+    
+//     //Toggle mobile menu Visibility;
+//     document.body.classList.toggle("show-mobile-menu");
+// })
