@@ -1,6 +1,6 @@
 import React from "react";
 //Image... 
-import Image1 from '../images/Image1.png'
+import Mechanic from '../images/Mechanic.jpg'
 
 export const About = () => {
     return (
@@ -18,7 +18,7 @@ export const About = () => {
 
                     <div className='about-stats'>
                         <div className='about-stat-card'>
-                            <p className='about-stat-number'>100+</p>
+                            <p className='about-stat-number'>20+</p>
                             <p className='about-stat-label'>Happy Clients</p>
                         </div>
 
@@ -30,7 +30,7 @@ export const About = () => {
                 </div>
 
                 <div className='about-image-wrapper'>
-                    <img src={Image1} alt='Automotive locksmith service' className='about-image'/>
+                    <img src={Mechanic} alt='Automotive locksmith service' className='about-image'/>
                 </div>
             </div>
         </section>

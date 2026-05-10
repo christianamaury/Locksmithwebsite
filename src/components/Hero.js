@@ -11,11 +11,11 @@ export const Hero = () => {
                     <div className='section-content'>
                         <div className='hero-details'>
                             <h1 className='title'>
-                                On-demand car locksmith
+                                Car Trouble? We Come to You – Phoenix and Surrounding Areas
                             </h1>
 
                             <p className='description'>
-                                Locked out or lost your keys? The Automotive Locksmith gets you back on the road fast with expert car lockout, key replacement, key programming, and ignition repair. Licensed and insured technicians arrive with the right tools—anytime, anywhere; 7 days a week.
+                                At A Plus Roadside Rescue, we specialize in fast, professional mobile mechanic services across Phoenix and surrounding areas. Whether your vehicle won’t start, is overheating, or needs urgent repairs, our experienced technicians are ready to help — anytime, anywhere.
                             </p>
                             
                             <div className='buttons'>

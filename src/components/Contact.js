@@ -20,12 +20,12 @@ export const Contact = () => {
 
                         <div className='contact-row'>
                             <span className='contact-icon'><Mail/></span>
-                            <span className='contact-text'>keysremotes@yahoo.com</span>
+                            <span className='contact-text'>brian.321@hotmail.com</span>
                         </div>
 
                         <div className='contact-row'>
                             <span className='contact-icon'><Clock3/></span>
-                            <span className='contact-text'>7 days a week, 8am-10pm</span>
+                            <span className='contact-text'>Monday - Sunday, 8am-10pm </span>
                         </div>
 
                         <div className='contact-row'>
