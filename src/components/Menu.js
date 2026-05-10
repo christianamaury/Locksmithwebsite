@@ -38,6 +38,22 @@ const services = [
         image: Image2
     }
 ];
+const additionalServices = [
+    "Radiator replacement",
+    "Water pumps",
+    "Alternators",
+    "Power steering pumps",
+    "Fuel pumps",
+    "Tune ups",
+    "Suspension",
+    "Steering components",
+    "AC system checks and replacements",
+    "Brakes",
+    "Scantool diagnostics",
+    "Vehicle pre purchase inspections",
+    "Towing",
+    "Car Key Programming"
+];
 
 export const Menu = () => {
     return (
@@ -46,6 +62,16 @@ export const Menu = () => {
                 <div className='services-header'>
                     <h2 className='section-title'>Our Services</h2>
                     <p className='services-subtitle'>Discover what we can do for you</p>
+                </div>
+                <div className='services-list-panel'>
+                    <ul className='services-list-grid'>
+                        {additionalServices.map((service) => (
+                            <li key={service} className='services-list-item'>
+                                <span className='services-list-badge' aria-hidden='true'>•</span>
+                                <span>{service}</span>
+                            </li>
+                        ))}
+                    </ul>
                 </div>
 
                 <div className='services-grid'>
