@@ -1,41 +1,48 @@
 import React from 'react';
 import {Car, KeyRound, Keyboard, Wrench, Clock3} from "lucide-react";
-import AssistanceGallery1 from "../images/AssistanceGallery1.png";
-import AssistanceGallery2 from "../images/AssistanceGallery2.png";
-import AssistanceGallery3 from "../images/AssistanceGallery3.png";
-import Image1 from "../images/Image1.png";
+import Image1 from "../images/Image1.jpg";
 import Image2 from "../images/Image2.jpg";
+import Image3 from "../images/Image3.jpg";
+import Image4 from "../images/Image4.jpg";
+import Image5 from "../images/Image5.jpg";
+import Image6 from "../images/Image6.jpg";
 
 const services = [
     {
         title: "Car Lockout Assistance",
         description: "Fast, damage-free entry for all makes and models—day or night.",
         icon: Car,
-        image: AssistanceGallery1
+        image: Image1
     },
     {
         title: "Key Replacement",
         description: "Cut and replace lost or stolen car keys and key fobs on-site.",
         icon: KeyRound,
-        image: AssistanceGallery2
+        image: Image2
     },
     {
         title: "Key Programming",
         description: "Advanced programming for transponder keys, remotes, and push-to-start fobs.",
         icon: Keyboard,
-        image: AssistanceGallery3
+        image: Image3
     },
     {
         title: "Broken Key Extraction",
         description: "Precision removal of snapped keys without damaging your locks.",
         icon: Wrench,
-        image: Image1
+        image: Image4
     },
     {
         title: "Emergency Locksmith",
         description: "Rapid response when you need help the most—anywhere, anytime.",
         icon: Clock3,
-        image: Image2
+        image: Image5
+    },
+    {
+        title: "Mobile Mechanic Service",
+        description: "On-site diagnostics and repairs to get you back on the road quickly.",
+        icon: Car,
+        image: Image6
     }
 ];
 const additionalServices = [
@@ -67,7 +74,9 @@ export const Menu = () => {
                     <ul className='services-list-grid'>
                         {additionalServices.map((service) => (
                             <li key={service} className='services-list-item'>
-                                <span className='services-list-badge' aria-hidden='true'>•</span>
+                                <span className='services-list-badge' aria-hidden='true'>
+                                    <Car/>
+                                </span>
                                 <span>{service}</span>
                             </li>
                         ))}

@@ -5,9 +5,9 @@ export const Footer = () => {
         <footer className='footer-section' id='footer'>
             <div className='section-content footer-main'>
                 <div className='footer-brand'>
-                    <h3 className='footer-brand-title'>The Automotive Locksmith</h3>
+                    <h3 className='footer-brand-title'>A Plus Roadside Rescue</h3>
                     <p className='footer-brand-text'>
-                        Emergency Automotive Locksmith • Licensed & Insured • Fast Response • 7 Days A Week
+                        Mobile Mechanic & Roadside Assistance in Phoenix • Fast Response • 7 Days a Week
                     </p>
                 </div>
 
