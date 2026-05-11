@@ -1,11 +1,11 @@
 import React from 'react';
 import {Car, KeyRound, Keyboard, Wrench, Clock3} from "lucide-react";
-import Image1 from "../images/Image1.jpg";
-import Image2 from "../images/Image2.jpg";
-import Image3 from "../images/Image3.jpg";
-import Image4 from "../images/Image4.jpg";
-import Image5 from "../images/Image5.jpg";
-import Image6 from "../images/Image6.jpg";
+import Image1 from "../images/Images1.png";
+import Image2 from "../images/Images2.png";
+import Image3 from "../images/Images3.png";
+import Image4 from "../images/Images4.png";
+import Image5 from "../images/Images5.png";
+import Image6 from "../images/Images6.png";
 
 const services = [
     {
