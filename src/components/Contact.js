@@ -9,7 +9,7 @@ export const Contact = () => {
                 <div className='contact-panel'>
                     <h2 className='section-title'>Get In Touch</h2>
                     <p className='contact-intro'>
-                        From emergency lockouts to key programming, we&apos;ve got you covered. Contact us today for fast, professional mobile service.
+                        From breakdowns and diagnostics to full on-site repairs, we&apos;ve got you covered. Contact us today for fast, reliable mobile mechanic service.
                     </p>
 
                     <div className='contact-list'>

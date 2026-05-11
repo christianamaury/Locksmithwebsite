@@ -13,7 +13,7 @@ export const About = () => {
                     </h2>
 
                     <p className='about-text'>
-                        We&apos;re a mobile automotive locksmith team dedicated to rapid, reliable service. Our licensed and insured experts handle everything from emergency lockouts to advanced key programming and ignition repair on-site. With clear, upfront pricing and a focus on customer care, we deliver professional results with zero hassle. We proudly serve local neighborhoods and surrounding areas.
+                        We provide a wide range of mobile mechanic services to keep your vehicle running at its best. From radiator replacements, water pumps, and alternators to brakes, suspension, steering, and AC system repairs, our technicians handle it all on-site. We also offer advanced diagnostics, tune-ups, fuel and power steering system repairs, pre-purchase vehicle inspections, towing, and car key programming delivering fast, reliable service wherever you are.
                     </p>
 
                     <div className='about-stats'>

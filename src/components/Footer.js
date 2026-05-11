@@ -7,7 +7,7 @@ export const Footer = () => {
                 <div className='footer-brand'>
                     <h3 className='footer-brand-title'>A Plus Roadside Rescue</h3>
                     <p className='footer-brand-text'>
-                        Mobile Mechanic & Roadside Assistance in Phoenix • Fast Response • 7 Days a Week
+                        Mobile Mechanic & Roadside Assistance in Phoenix • Fast Response • Monday thru Sunday
                     </p>
                 </div>
 
@@ -23,10 +23,10 @@ export const Footer = () => {
 
             <div className='section-content footer-bottom'>
                 <p className='copyright-text'>
-                    © 2026 The Automotive Locksmith LLC. All rights reserved.
+                    © 2025-2026 A Plus Roadside Rescue LLC. All rights reserved.
                 </p>
                 <p className='byline-text'>
-                    Created and licensed by Sweetest Interactive AdsMedia
+                    Created by Sweetest Interactive AdsMedia
                 </p>
             </div>
         </footer>

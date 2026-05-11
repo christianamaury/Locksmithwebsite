@@ -378,12 +378,13 @@ img {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    filter: brightness(1.08);
 }
 
 .service-card-overlay {
     position: absolute;
     inset: 0;
-    background: rgba(10, 15, 32, 0.48);
+    background: rgba(10, 15, 32, 0.32);
 }
 
 .service-card-content {
