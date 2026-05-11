@@ -585,6 +585,10 @@ img {
 }
 
 @media screen and (max-width: 900px) {
+    :root {
+        --header-height: 142px;
+    }
+
     body.show-mobile-menu header::before {
         content: "";
         position: fixed;
@@ -598,8 +602,15 @@ img {
     }
 
     .site-header .navbar {
+        min-height: var(--header-height);
         grid-template-columns: 1fr auto;
+        grid-template-areas:
+            "logo menu"
+            "call call";
         gap: 0.8rem;
+        padding-top: 0.85rem;
+        padding-bottom: 0.85rem;
+        align-items: center;
     }
 
     .logo-text {
@@ -608,14 +619,30 @@ img {
         white-space: normal;
     }
 
+    .nav-logo {
+        grid-area: logo;
+    }
+
     .logo-img {
         width: 38px;
         height: 38px;
     }
 
+    .header-call-button {
+        display: inline-flex;
+        grid-area: call;
+        justify-self: stretch;
+        justify-content: center;
+        width: 100%;
+        padding: 0.85rem 1.25rem;
+        font-size: 1rem;
+    }
+
     .navbar #menu-open-button {
         display: block;
-        color: #1f2937;
+        grid-area: menu;
+        justify-self: end;
+        color: var(--color-primary);
         z-index: 101;
     }
 
