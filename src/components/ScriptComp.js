@@ -1,4 +1,3 @@
-import React from "react";
 import {useEffect} from "react";
 
 // useEffect lets you run side effects in Functional Components; 

@@ -1,56 +1,34 @@
 import React from "react";
-import {Link} from "react-scroll";
 
 export const Footer = () => {
     return (
-        <footer className='footer-section' id='footer'>  
-            <div className='section-content'>
-                <p className='copyright-text'>
-                Copyright &#169; A Plus Roadside Rescue LLC
-                </p>
+        <footer className='footer-section' id='footer'>
+            <div className='section-content footer-main'>
+                <div className='footer-brand'>
+                    <h3 className='footer-brand-title'>A Plus Roadside Rescue</h3>
+                    <p className='footer-brand-text'>
+                        Mobile Mechanic & Roadside Assistance in Phoenix • Fast Response • Monday thru Sunday
+                    </p>
+                </div>
 
-            <div className='social-link-list'>
-                    {/* Removing the Social Media Icons */}
-
-                    {/* <Link activeClass='active' to='intro' className='social-link'>  */}
-                        {/* Facebook Logo from Lucide Library*/}
-                        {/* <FacebookIcon/>
-                    </Link> */}
-
-                    {/* <Link activeClass='active' to='intro' className='social-link'>  */}
-                        {/* Facebook Logo from Lucide Library*/}
-                        {/* <Instagram/>
-                    </Link> */}
-
-                    {/* <Link activeClass='active' to='intro' className='social-link'>  */}
-                        {/* Facebook Logo from Lucide Library*/}
-                        {/* <Twitter/>
-                    </Link>  */}
-
-                    <a href='https://sweetestadsmedia.com' target='_blank' rel='noopener noreferrer' className='policy-link'>
-                          {/* Created by Sweetest Interactive AdsMedia */}
-                    </a>                        
+                <div className='footer-links'>
+                    <h4 className='footer-links-title'>Quick Links</h4>
+                    <ul>
+                        <li><a href='#about'>About</a></li>
+                        <li><a href='#services'>Services</a></li>
+                        <li><a href='#contact'>Contact</a></li>
+                    </ul>
+                </div>
             </div>
 
-            <p className='policy-text'>
-                {/* {/* We would need to create the Privacy Policy */} 
-                {/* <Link activeClass='active' to='intro' className='policy-link'> 
-                    Privacy Policy
-                </Link> */}
-
-                <span className='separator'> . </span>
-                
-                {/* We would need to create the Refund Policy */}
-                {/* <Link activeClass='active' to='intro' className='policy-link'> 
-                    Refund Policy
-                </Link> */}
-                    {/* 
-                    <a href=# class="policy-link">
-                        Privacy Policy.
-                    </a> 
-                    */}
+            <div className='section-content footer-bottom'>
+                <p className='copyright-text'>
+                    © 2025-2026 A Plus Roadside Rescue LLC. All rights reserved.
                 </p>
-            </div> 
+                <p className='byline-text'>
+                    Created by Sweetest Interactive AdsMedia
+                </p>
+            </div>
         </footer>
     )
 }

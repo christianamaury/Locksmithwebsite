@@ -1,4 +1,3 @@
-import logo from './logo.svg';
 import './App.css';
 //Importing Components
 import {Header} from './components/Header'
@@ -7,7 +6,6 @@ import { About } from './components/About';
 import { Menu } from './components/Menu';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
-import {Gallery} from './components/Gallery';
 //Importing Script
 import { ScriptComp } from './components/ScriptComp';
 
@@ -18,7 +16,6 @@ function App() {
       <Hero/>
       <About/>
       <Menu/>
-      <Gallery/>
       <Contact/>
       <Footer/>
       <ScriptComp/>
