@@ -47,7 +47,8 @@ const additionalServices = [
     "Scantool diagnostics",
     "Vehicle pre purchase inspections",
     "Towing",
-    "Car Key Programming"
+    "Car Key Programming",
+    "Dead Battery Replacement"
 ];
 
 export const Menu = () => {
