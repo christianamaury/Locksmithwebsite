@@ -18,10 +18,10 @@ export const Contact = () => {
                             <span className='contact-text'>Call Now (480) 442-5228</span>
                         </a>
 
-                        <div className='contact-row'>
+                        <a href='mailto:brian@aplusroadsiderescue.com' className='contact-row'>
                             <span className='contact-icon'><Mail/></span>
-                            <span className='contact-text'>brian.321@hotmail.com</span>
-                        </div>
+                            <span className='contact-text'>brian@aplusroadsiderescue.com</span>
+                        </a>
 
                         <div className='contact-row'>
                             <span className='contact-icon'><Clock3/></span>

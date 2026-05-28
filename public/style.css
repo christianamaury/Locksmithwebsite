@@ -347,18 +347,20 @@ img {
     justify-content: center;
     width: 38px;
     height: 38px;
+    /*
     border-radius: 12px;
     background: linear-gradient(180deg, rgba(53, 72, 93, 0.78) 0%, rgba(40, 58, 79, 0.88) 100%);
-    color: #31ceff;
-    flex-shrink: 0;
     border: 1px solid rgba(49, 206, 255, 0.18);
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 8px 16px rgba(15, 23, 42, 0.2);
     backdrop-filter: blur(3px);
+    */
+    color: #31ceff;
+    flex-shrink: 0;
 }
 
 .services-list-badge svg {
-    width: 20px;
-    height: 20px;
+    width: 24px;
+    height: 24px;
     stroke-width: 2.1;
 }
 
@@ -556,6 +558,30 @@ img {
     font-size: clamp(0.95rem, 1.06vw, 1.12rem);
 }
 
+.footer-bottom .byline-text {
+    cursor: pointer;
+    animation: byline-color-pulse 2.8s ease-in-out infinite;
+    transition: color 0.2s ease;
+}
+
+.footer-bottom .byline-text:hover,
+.footer-bottom .byline-text:focus-visible,
+.footer-bottom .byline-text:active {
+    animation: none;
+    color: var(--color-white);
+}
+
+@keyframes byline-color-pulse {
+    0%,
+    100% {
+        color: #9ca3af;
+    }
+
+    50% {
+        color: var(--color-white);
+    }
+}
+
 /* Responsive */
 @media screen and (max-width: 1180px) {
     .site-header .navbar {
@@ -726,6 +752,11 @@ img {
     .footer-bottom {
         flex-direction: column;
         align-items: flex-start;
+        margin-top: 1rem;
+    }
+
+    .footer-bottom .byline-text {
+        margin-bottom: 1rem;
     }
 
     .contact-row {
