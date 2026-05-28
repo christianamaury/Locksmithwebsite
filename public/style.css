@@ -560,13 +560,26 @@ img {
 
 .footer-bottom .byline-text {
     cursor: pointer;
+    animation: byline-color-pulse 2.8s ease-in-out infinite;
     transition: color 0.2s ease;
 }
 
 .footer-bottom .byline-text:hover,
 .footer-bottom .byline-text:focus-visible,
 .footer-bottom .byline-text:active {
+    animation: none;
     color: var(--color-white);
+}
+
+@keyframes byline-color-pulse {
+    0%,
+    100% {
+        color: #9ca3af;
+    }
+
+    50% {
+        color: var(--color-white);
+    }
 }
 
 /* Responsive */
@@ -739,6 +752,11 @@ img {
     .footer-bottom {
         flex-direction: column;
         align-items: flex-start;
+        margin-top: 1rem;
+    }
+
+    .footer-bottom .byline-text {
+        margin-bottom: 1rem;
     }
 
     .contact-row {
