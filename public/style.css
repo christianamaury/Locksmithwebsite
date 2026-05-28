@@ -556,6 +556,17 @@ img {
     font-size: clamp(0.95rem, 1.06vw, 1.12rem);
 }
 
+.footer-bottom .byline-text {
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.footer-bottom .byline-text:hover,
+.footer-bottom .byline-text:focus-visible,
+.footer-bottom .byline-text:active {
+    color: var(--color-white);
+}
+
 /* Responsive */
 @media screen and (max-width: 1180px) {
     .site-header .navbar {

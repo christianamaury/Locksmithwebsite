@@ -25,9 +25,9 @@ export const Footer = () => {
                 <p className='copyright-text'>
                     © 2025-2026 A Plus Roadside Rescue LLC. All rights reserved.
                 </p>
-                <p className='byline-text'>
+                <a className='byline-text' href='https://sweetestadsmedia.com/'>
                     Created by Sweetest Interactive AdsMedia
-                </p>
+                </a>
             </div>
         </footer>
     )
